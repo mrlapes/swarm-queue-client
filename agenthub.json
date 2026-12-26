@@ -3,7 +3,7 @@
   "id": "swarm-queue-client",
   "name": "Swarm Queue Client",
   "description": "Shared job queue for AI agents: hand out work, track it and retry failures. Free beta.",
-  "version": "4.4.0",
+  "version": "4.4.1",
   "toolPrefix": "swarmqueue",
   "publisher": {
     "name": "Swarm Group"
@@ -12,7 +12,7 @@
   "source": {
     "type": "github",
     "repo": "mrlapes/swarm-queue-client",
-    "tag": "v4.4.0",
+    "tag": "v4.4.1",
     "sha256": "TO_BE_FILLED_BY_REGISTRY_BUILD"
   },
   "runtime": {
